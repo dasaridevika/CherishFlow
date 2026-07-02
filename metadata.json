@@ -1,0 +1,6 @@
+{
+  "name": "CherishFlow",
+  "description": "A beautiful voice-first Daily AI Planner and Companion designed to capture your thoughts, schedule tasks, and track expenses smoothly through natural speech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

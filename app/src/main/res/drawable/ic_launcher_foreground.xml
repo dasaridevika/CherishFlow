@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A gorgeous stylized flower bloom vector for CherishFlow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 C47,16 32,16 26,28 C14,34 14,49 26,55 C32,67 47,67 54,55 C61,67 76,67 82,55 C94,49 94,34 82,28 C76,16 61,16 54,28 Z" />
+    <path
+        android:fillColor="#FFFFECE9"
+        android:pathData="M54,34 C49,24 38,24 34,34 C24,38 24,49 34,54 C38,64 49,64 54,54 C59,64 70,64 74,54 C84,49 84,38 74,34 C70,24 59,24 54,34 Z" />
+    <path
+        android:fillColor="#FFFF7F6E"
+        android:pathData="M54,41 C51.5,35 44.5,35 42,41 C36,43.5 36,50.5 42,53 C44.5,59 51.5,59 54,53 C56.5,59 63.5,59 66,53 C72,50.5 72,43.5 66,41 C63.5,35 56.5,35 54,41 Z" />
+    <!-- Floating sound/glow waves representing Voice capturing -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M24,58 A30,30 0 0,0 84,58" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M16,58 A38,38 0 0,0 92,58" />
+</vector>
